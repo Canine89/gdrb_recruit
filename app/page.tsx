@@ -37,7 +37,8 @@ const navLinks = [
   { label: "회사", href: "#about" },
   { label: "모집", href: "#roles" },
   { label: "업무", href: "#work" },
-  { label: "복지", href: "#benefits" }
+  { label: "복지", href: "#benefits" },
+  { label: "절차", href: "#process" }
 ];
 
 const roleHighlights = [
@@ -306,6 +307,22 @@ export default function Home() {
               </article>
             );
           })}
+        </div>
+      </section>
+
+      <section className="section process-section" id="process">
+        <div className="section-heading">
+          <p className="eyebrow">Hiring process</p>
+          <h2>채용은 이렇게 진행해요</h2>
+          <p>
+            서류 합격자에게만 개별 연락드립니다. <br/> 채용 프로세스는 다음을 참조하세요.
+          </p>
+        </div>
+        <div className="process-card">
+          <img
+            src="/process.png"
+            alt="채용 프로세스: 1차 면접과 과제에서 직무 역량과 협업 방식을 확인하고, 2차 면접과 과제는 상황에 따라 진행합니다."
+          />
         </div>
       </section>
 
