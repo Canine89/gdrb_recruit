@@ -635,14 +635,29 @@ h3 {
   }
 
   .hero {
-    background-position: center top;
-    background-size: auto 100%;
-    min-height: auto;
-    padding: 140px 20px 74px;
+    align-items: flex-start;
+    background-image: none;
+    min-height: 840px;
+    overflow: hidden;
+    padding: 140px 20px 390px;
+  }
+
+  .hero::after {
+    background: url("/hero-team.png") center bottom / auto 360px no-repeat;
+    bottom: 0;
+    content: "";
+    height: 360px;
+    left: 0;
+    position: absolute;
+    right: 0;
+    z-index: 1;
   }
 
   h1 {
-    letter-spacing: -1.8px;
+    font-size: 36px;
+    letter-spacing: -1.55px;
+    line-height: 1.12;
+    margin-bottom: 16px;
   }
 
   h2 {
@@ -650,12 +665,17 @@ h3 {
   }
 
   .hero-copy {
-    font-size: 16px;
+    font-size: 14px;
+    line-height: 1.55;
+    margin-bottom: 18px;
   }
 
   .hero-actions {
     align-items: stretch;
     flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 310px;
   }
 
   .button {
@@ -663,7 +683,7 @@ h3 {
   }
 
   .quick-info {
-    margin-top: -24px;
+    margin-top: 0;
     padding: 0 20px 54px;
   }
 
