@@ -1,0 +1,13 @@
+.next/
+node_modules/
+out/
+dist/
+
+.DS_Store
+public/.DS_Store
+
+*.log
+.env*
+
+ChatGPT Image*.png
+pixar-style-ui-sprite-Photoroom*.png
